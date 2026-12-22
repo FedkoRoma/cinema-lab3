@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ua.edu.cinema'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'ua.edu.cinema.lab3'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    testOptions { unitTests.includeAndroidResources = true }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
+tasks.withType(Test).configureEach {
+    systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+    systemProperty 'maven.repo.local', layout.buildDirectory.dir('robolectric-m2').get().asFile.absolutePath
+    systemProperty 'user.home', layout.buildDirectory.dir('test-home').get().asFile.absolutePath
+    doFirst { layout.buildDirectory.dir('test-home').get().asFile.mkdirs() }
+    systemProperty 'java.io.tmpdir', layout.buildDirectory.dir('test-tmp').get().asFile.absolutePath
+    doFirst { layout.buildDirectory.dir('test-tmp').get().asFile.mkdirs() }
+    maxHeapSize = '2g'
+}

@@ -1,0 +1,5 @@
+<resources>
+ <color name="burgundy">#B51F32</color><color name="ink">#17242C</color>
+ <color name="muted">#596973</color><color name="surface">#FFFFFF</color>
+ <color name="background">#F3F5F7</color><color name="line">#DAE1E5</color>
+</resources>

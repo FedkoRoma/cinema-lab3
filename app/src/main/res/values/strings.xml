@@ -1,0 +1,13 @@
+<resources>
+ <string name="app_name">Кадр · Квитки</string><string name="brand">КАДР</string>
+ <string name="main_title">Мої квитки</string><string name="subtitle">Кінотеатр завжди поруч</string>
+ <string name="create_ticket">Створити квиток</string><string name="loading">Завантаження…</string>
+ <string name="view">Перегляд</string><string name="edit">Змінити</string><string name="delete">Видалити</string>
+ <string name="back">Назад</string><string name="save">Зберегти квиток</string><string name="edit_ticket">Редагувати квиток</string>
+ <string name="movie">Назва фільму</string><string name="cinema">Кінотеатр</string><string name="show_time">Дата й час показу</string>
+ <string name="date_hint">2027-01-10 18:00</string><string name="choose_time">Обрати дату й час</string>
+ <string name="hall">Зала</string><string name="seat">Місце</string><string name="price">Ціна, грн</string>
+ <string name="customer">Покупець</string><string name="price_hint">180.00</string>
+ <string name="required_note">Усі поля обов’язкові. Місце має бути вільним для цього показу.</string>
+ <string name="empty">Квитків ще немає. Створіть перший квиток.</string>
+</resources>
